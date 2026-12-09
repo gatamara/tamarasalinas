@@ -8,7 +8,7 @@ export function StackOrbit() {
   return (
     <section id="stack" className="py-24 md:py-32">
       <div className="text-center">
-        <p className="font-mono text-xs uppercase tracking-[0.3em] text-pink">05 · Stack</p>
+        <p className="font-mono text-xs uppercase tracking-[0.3em] text-pink">06 · Stack</p>
         <h2 className="mt-3 font-display text-4xl font-bold md:text-5xl">
           Todo gira en torno a <span className="text-gradient">TypeScript</span>
         </h2>

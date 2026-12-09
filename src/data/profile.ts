@@ -4,9 +4,9 @@ export const profile = {
   name: "Tamara Salinas",
   role: "Frontend Developer",
   location: "Chile",
-  roles: ["Frontend Developer", "TypeScript · React · Vue", "Micro-frontends & SSO", "Hola Mundo!"],
+  roles: ["Frontend Developer", "Arquitectura hexagonal + MVVM", "TypeScript · React · Vue", "Micro-frontends & Strangler Fig", "Hola Mundo!"],
   summary:
-    "Construyo frontends a escala con TypeScript: micro-frontends, autenticación y arquitectura que se puede mantener. Cubro el ciclo completo, del diseño de la arquitectura a producción.",
+    "Construyo frontends con arquitectura: hexagonal + MVVM, micro-frontends y migración de monolitos con Strangler Fig. TypeScript, del diseño de la arquitectura a producción.",
   email: "dev.tamara29@gmail.com",
   links: {
     github: "https://github.com/gatamara",
@@ -178,12 +178,12 @@ export const current = {
     {
       icon: "🧩",
       title: "Monorepo de micro-frontends",
-      text: "De POC a producción con Turborepo, pnpm y Module Federation. Migración incremental del monolito, decisiones en ADRs y onboarding en menos de 15 minutos.",
+      text: "De POC a producción con Turborepo, pnpm y Module Federation para estrangular el monolito módulo a módulo (Strangler Fig), con ADRs y onboarding en menos de 15 minutos.",
     },
     {
       icon: "🏛️",
-      title: "Arquitectura hexagonal",
-      text: "Casos de uso desacoplados del framework, convivencia con el login legacy y sincronización de contraseñas monolito ↔ Cognito.",
+      title: "Arquitectura hexagonal + MVVM",
+      text: "Impulsada en el equipo: dominio, aplicación e infraestructura separados, ViewModels como única puerta a los casos de uso y convivencia con el legacy durante la migración.",
     },
     {
       icon: "🛡️",
@@ -197,7 +197,7 @@ export const current = {
 /* ---------- Stack en órbita ---------- */
 
 export const orbits: string[][] = [
-  ["TypeScript", "React", "Vue 3", "Next.js"],
-  ["Tailwind", "Storybook", "Vitest", "Playwright", "Pinia"],
-  ["Module Federation", "Turborepo", "AWS Cognito", "GitHub Actions", "Docker", "Claude Code"],
+  ["TypeScript", "React", "Vue 3", "Next.js", "Hexagonal"],
+  ["MVVM", "Tailwind", "Storybook", "Vitest", "Playwright", "Pinia"],
+  ["Strangler Fig", "Module Federation", "Turborepo", "AWS Cognito", "GitHub Actions", "Claude Code"],
 ];

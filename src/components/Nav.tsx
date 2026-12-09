@@ -6,6 +6,7 @@ const items = [
   { href: "#origen", label: "Origen" },
   { href: "#pre-ia", label: "Pre-IA" },
   { href: "#actual", label: "Hoy" },
+  { href: "#arquitectura", label: "Arquitectura" },
   { href: "#ia", label: "IA" },
   { href: "#contacto", label: "Contacto" },
 ];

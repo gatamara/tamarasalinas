@@ -79,7 +79,7 @@ export function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
         >
-          <p className="font-mono text-xs uppercase tracking-[0.3em] text-pink">06 · Contacto</p>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-pink">07 · Contacto</p>
           <h2 className="mt-3 font-display text-4xl font-bold md:text-5xl">
             ¿<span className="text-gradient">Conversamos</span>?
           </h2>

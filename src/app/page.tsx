@@ -1,4 +1,5 @@
 import { AIEra } from "@/components/AIEra";
+import { Architecture } from "@/components/Architecture";
 import { Contact } from "@/components/Contact";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
@@ -18,6 +19,7 @@ export default function Home() {
         <Origin />
         <PreAI />
         <CurrentEra />
+        <Architecture />
         <AIEra />
         <StackOrbit />
         <Contact />

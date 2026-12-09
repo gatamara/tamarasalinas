@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-code), ui-monospace, monospace;
+  --font-retro: var(--font-retro-face), ui-monospace, monospace;
+
+  --color-space: #07060d;
+  --color-star: #f4f1ff;
+  --color-muted: #a3a1b8;
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-pink: #ff5586;
+  --color-violet: #a78bfa;
+  --color-cyan: #67e8f9;
+
+  --animate-orbit: orbit var(--orbit-duration, 40s) linear infinite;
+  --animate-counter-orbit: orbit var(--orbit-duration, 40s) linear infinite reverse;
+  --animate-blink: blink 1s steps(1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes orbit {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-space);
+  background-image:
+    radial-gradient(60rem 40rem at 85% -10%, rgb(167 139 250 / 0.14), transparent 60%),
+    radial-gradient(50rem 35rem at -10% 30%, rgb(255 85 134 / 0.1), transparent 60%);
+  color: var(--color-star);
+}
+
+::selection {
+  background: var(--color-pink);
+  color: white;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-pink), var(--color-violet), var(--color-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass {
+  background: rgb(255 255 255 / 0.04);
+  border: 1px solid var(--color-line);
+  backdrop-filter: blur(12px);
+}
+
+/* ---------- Windows 98 (era pre-IA) ---------- */
+.w98 {
+  background: #c0c0c0;
+  color: #000;
+  border: 2px solid;
+  border-color: #fff #404040 #404040 #fff;
+  box-shadow:
+    inset -1px -1px #808080,
+    inset 1px 1px #dfdfdf;
+}
+.w98-inset {
+  border: 2px solid;
+  border-color: #808080 #fff #fff #808080;
+  background: #fff;
+}
+.w98-title {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #fff;
+}
+.w98-title-inactive {
+  background: linear-gradient(90deg, #808080, #b5b5b5);
+  color: #dcdcdc;
+}
+.w98-btn {
+  background: #c0c0c0;
+  color: #000;
+  border: 2px solid;
+  border-color: #fff #404040 #404040 #fff;
+  box-shadow: inset -1px -1px #808080;
+}
+.w98-btn:active {
+  border-color: #404040 #fff #fff #404040;
+  box-shadow: inset 1px 1px #808080;
+}
+.crt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgb(0 0 0 / 0.12) 0 1px, transparent 1px 3px);
+  mix-blend-mode: multiply;
+  border-radius: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
